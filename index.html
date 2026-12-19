@@ -138,7 +138,7 @@ document.getElementById('reveal').addEventListener('click', function(){
         master.connect(ctx.destination); master.connect(delay); delay.connect(ctx.destination);
       }
       if(!playing){
-        await ctx.resume(); tick(); timer = setInterval(tick,420);
+        await ctx.resume(); 
         playing = true; btn.textContent = '⏸ Pause';
       } else {
         clearInterval(timer); playing = false; btn.textContent = '🎵 Play the song';
